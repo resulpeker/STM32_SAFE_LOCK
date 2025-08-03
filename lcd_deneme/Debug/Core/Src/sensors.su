@@ -1,0 +1,4 @@
+../Core/Src/sensors.c:22:6:delay	24	static
+../Core/Src/sensors.c:27:6:HAL_TIM_IC_CaptureCallback	16	static
+../Core/Src/sensors.c:64:6:HCSR04_Read	8	static
+../Core/Src/sensors.c:72:6:final_state	8	static
